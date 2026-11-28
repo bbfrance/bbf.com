@@ -23,6 +23,7 @@ Content is original and first-hand: recipes are tested in our own kitchen, resta
 ## Burger news (English)
 
 - [Burger news](https://burgerbreton.com/en/news/): Openings, trends, events and the people shaping burger culture, reported as it happens.
+- [The Champions Burger 2026: Stops, Prices, Winners](https://burgerbreton.com/en/news/the-champions-burger-2026/): Spain's touring burger festival wrapped up its 36-stop 2026 tour in September; here is every stop, what a burger cost, how the public vote works and who won.
 - [McDonald's Growth Strategy 2026, Market by Market](https://burgerbreton.com/en/news/mcdonalds-growth-strategy-2026/): Every 2026 menu launch and test, sorted by country, date and status, and how each one fits the McDonald's > NEXT plan revealed in Las Vegas.
 - [Big Mac Calories: 580 in the US, 557 in Japan](https://burgerbreton.com/en/news/big-mac-calories/): A US Big Mac has 580 calories and 1,060 mg of sodium. Full nutrition facts, the meal total, the Whopper gap and why Australia's has 7 g less fat.
 - [Wendy's Franchisee Bankruptcy: Meritage Explained](https://burgerbreton.com/en/news/wendys-franchisee-bankruptcy-meritage/): Meritage ran 314 Wendy's when it filed for Chapter 11. About 93 have closed, and Wendy's wants to buy up to 163. Here is what it means.
@@ -794,6 +795,7 @@ Content is original and first-hand: recipes are tested in our own kitchen, resta
 ## Actu burger (Français)
 
 - [Actu burger](https://burgerbreton.com/fr/actu/): Ouvertures, tendances, événements et portraits : l'actualité du burger racontée au moment où elle se produit.
+- [The Champions Burger 2026 : dates, prix, palmarès](https://burgerbreton.com/fr/actu/the-champions-burger-2026-dates-palmares/): Entrée gratuite, burger à 12,95 € en moyenne, 36 étapes en Espagne et 5 en France : dates, prix et palmarès 2026 du festival, dont le doublé de Godeo.
 - [Stratégie McDonald's 2026 : nouveautés par pays](https://burgerbreton.com/fr/actu/strategie-mcdonalds-2026/): McDonald's en 2026 : Big Arch, boissons McCafé, poulet pané à la main et McDeal à 5 €, chaque nouveauté datée et rattachée à son pays.
 - [Calories du Big Mac : 580 kcal aux États-Unis](https://burgerbreton.com/fr/actu/calories-big-mac/): Calories du Big Mac : 580 kcal aux États-Unis, 557 au Japon. Lipides, sel, protéines, menu et Whopper comparés, chiffres sourcés et datés.
 - [Faillite du franchisé Wendy's : le cas Meritage](https://burgerbreton.com/fr/actu/faillite-franchise-wendys-meritage/): Meritage (314 Wendy's) s'est placé en Chapter 11 : fermetures, salariés, 146,9 M$ réclamés, rachat par Wendy's. Faits sourcés au 12 novembre 2026.
@@ -1561,6 +1563,7 @@ Content is original and first-hand: recipes are tested in our own kitchen, resta
 ## Actualidad de la hamburguesa (Español)
 
 - [Actualidad de la hamburguesa](https://burgerbreton.com/es/actualidad/): Aperturas, tendencias, eventos y las personas que dan forma a la cultura de la hamburguesa, contado según ocurre.
+- [The Champions Burger 2026: fechas y ganadores](https://burgerbreton.com/es/actualidad/the-champions-burger-2026-fechas-ganadores/): Las 36 etapas de la gira 2026 en España, los ganadores de Leganés, Barakaldo y París, precios (12,95 € de media) y lo que se sabe de 2027.
 - [Estrategia McDonald's 2026: novedades por país](https://burgerbreton.com/es/actualidad/estrategia-mcdonalds-2026/): Big Arch a 8 € en España, bebidas McCafé, pollo empanado a mano y McDeal a 5 €: qué lanzó McDonald's en 2026, dónde y cuándo.
 - [Calorías Big Mac: 580 en EE. UU. y 557 en Japón](https://burgerbreton.com/es/actualidad/calorias-big-mac/): Un Big Mac tiene 580 kcal en EE. UU., 559 en Australia y 557 en Japón. Tabla nutricional, sal, menú y comparativa con el Whopper, con fuentes.
 - [Quiebra del franquiciado de Wendy's: el caso Meritage](https://burgerbreton.com/es/actualidad/quiebra-franquiciado-wendys-meritage/): Meritage, que operaba 314 Wendy's en EE. UU., se acogió al Capítulo 11: unos 93 cierres, una oferta de Wendy's por hasta 163 locales y 9000 empleados en vilo.
