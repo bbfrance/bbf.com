@@ -43,6 +43,7 @@ Content is original and first-hand: recipes are tested in our own kitchen, resta
 ## Burger recipes (English)
 
 - [Burger recipes](https://burgerbreton.com/en/recipes/): Burger recipes and techniques, from the patty to the bun, tested in our kitchen with exact quantities and timings.
+- [Whopper with Cheese Copycat Recipe, Flame-Grilled](https://burgerbreton.com/en/recipes/whopper-with-cheese-copycat-recipe/): My tested Burger King Whopper with Cheese copycat: a thin 4 oz flame-grilled patty, two cheese slices melted at the flip, and what each market serves.
 - [Big Carl Copycat Recipe: Carl's Jr. at Home](https://burgerbreton.com/en/recipes/big-carl-copycat-recipe/): Big Carl copycat recipe: two charbroiled 3.5 oz patties, American cheese, homemade Classic Sauce and lettuce on a toasted seeded bun. Makes 2 in 50 min.
 - [Hungry Jack's Double Whopper Cheese Recipe](https://burgerbreton.com/en/recipes/hungry-jacks-double-whopper-cheese-recipe/): Make Hungry Jack's Double Whopper Cheese at home: two flame-grilled patties, melted cheese, mayo and tomato sauce. Tested for two, from the official build.
 - [Lentil Burger Recipe: Patties That Don't Crumble](https://burgerbreton.com/en/recipes/lentil-burger-recipe/): A gram-by-gram ratio for firm, crisp lentil patties, cooked in a skillet or baked, with vegan, red lentil and mushroom variations.
@@ -820,6 +821,7 @@ Content is original and first-hand: recipes are tested in our own kitchen, resta
 ## Recettes de burgers (Français)
 
 - [Recettes de burgers](https://burgerbreton.com/fr/recettes/): Nos recettes et techniques de burgers, du steak haché au pain, testées dans notre cuisine avec les quantités et les temps de cuisson exacts.
+- [Recette Whopper Cheese maison (Burger King)](https://burgerbreton.com/fr/recettes/recette-whopper-cheese-maison/): Steak fin de 113 g grillé à la flamme, 2 tranches de fromage fondu posées au retournement : ma recette du Whopper Cheese pour 2, testée au barbecue.
 - [Burger aux lentilles : la recette qui se tient](https://burgerbreton.com/fr/recettes/burger-aux-lentilles/): Burger aux lentilles qui ne se défait pas : le ratio au gramme près, 6 étapes, cuisson poêle ou four, version vegan et variante aux lentilles corail.
 - [Recette Big Carl maison : le double de Carl's Jr.](https://burgerbreton.com/fr/recettes/recette-big-carl-maison/): Deux steaks de 99 g saisis à la fonte, cheddar fondu, iceberg et Classic Sauce maison : ma recette du Big Carl de Carl's Jr. pour 2, testée et sourcée.
 - [Recette Double Whopper Cheese de Hungry Jack's](https://burgerbreton.com/fr/recettes/recette-double-whopper-cheese-hungry-jacks/): Double Whopper Cheese de Hungry Jack's fait maison : 2 steaks de 113 g grillés à la flamme, fromage fondu, sauces séparées. Recette testée en 7 étapes.
@@ -1593,6 +1595,7 @@ Content is original and first-hand: recipes are tested in our own kitchen, resta
 ## Recetas de hamburguesas (Español)
 
 - [Recetas de hamburguesas](https://burgerbreton.com/es/recetas/): Recetas y técnicas de hamburguesas, de la carne al pan, probadas en nuestra cocina con cantidades y tiempos exactos.
+- [Receta Whopper con queso casera (Burger King)](https://burgerbreton.com/es/recetas/receta-whopper-con-queso-casera/): Carne fina de 113 g a fuego muy vivo y 2 lonchas de queso fundidas al darle la vuelta: mi Whopper con queso casera, paso a paso, con tiempos y temperaturas.
 - [Hamburguesa de lentejas que no se deshace](https://burgerbreton.com/es/recetas/hamburguesa-de-lentejas/): Hamburguesa de lentejas casera que no se deshace: proporciones al gramo, a la sartén o al horno, versión vegana sin huevo y los 5 errores que la rompen.
 - [Receta Big Carl casera: la doble de Carl's Jr.](https://burgerbreton.com/es/recetas/receta-big-carl-casera/): Dos carnes de 99 g a la parrilla, queso fundido, lechuga y Salsa Clásica en pan con sésamo: mi Big Carl para 2, con lo que Carl's Jr. publica y lo que no.
 - [Receta Double Whopper Cheese de Hungry Jack's](https://burgerbreton.com/es/recetas/receta-double-whopper-cheese-hungry-jacks/): Receta casera del Double Whopper Cheese de Hungry Jack's: 2 carnes finas a la llama, queso fundido, 4.152 kJ según la ficha australiana y montaje en 7 pasos.
