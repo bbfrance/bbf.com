@@ -45,6 +45,7 @@ Content is original and first-hand: recipes are tested in our own kitchen, resta
 - [Burger recipes](https://burgerbreton.com/en/recipes/): Burger recipes and techniques, from the patty to the bun, tested in our kitchen with exact quantities and timings.
 - [Big Tasty Sauce Recipe: Smoky McDonald's Copycat](https://burgerbreton.com/en/recipes/big-tasty-sauce-recipe/): A no-cook copycat of McDonald's smoky Big Tasty sauce, built from the UK ingredient list: sour cream, a measured dose of liquid smoke, grams and US cups.
 - [Culver's ButterBurger Deluxe Copycat Recipe](https://burgerbreton.com/en/recipes/culvers-deluxe-copycat-recipe/): Culver's Deluxe copycat: fresh beef seared on a hot griddle, butter on the toasted crown only, Wisconsin cheese, lettuce, tomato, onion, pickles and mayo.
+- [Quinoa Burger Recipe That Doesn't Fall Apart](https://burgerbreton.com/en/recipes/quinoa-burger-recipe/): A weighed, tested-ratio quinoa black bean burger that holds its shape, with oven and skillet methods, an egg-free version and a sourced protein breakdown.
 - [Smash Burger Guide: History, Science, Technique](https://burgerbreton.com/en/recipes/smash-burger-guide/): What a smash burger is, who really invented it, why the crust only forms on a dry surface, and the five mistakes that leave you with a grey, steamed patty.
 - [A&W Double Cheeseburger Copycat Recipe (1/3 lb)](https://burgerbreton.com/en/recipes/a-and-w-double-cheeseburger-copycat/): A&W's US Cheeseburger is already a double. What's in it, the 1/3 lb beef story, calories, and my 25-minute copycat for two.
 - [Hungry Jack's Whopper Cheese Recipe (Copycat)](https://burgerbreton.com/en/recipes/hungry-jacks-whopper-cheese-recipe/): My Hungry Jack's Whopper Cheese copycat, built from the chain's June 2026 ingredient list: flame-grilled beef, melted cheese, salad, mayo and tomato sauce.
@@ -865,6 +866,7 @@ Content is original and first-hand: recipes are tested in our own kitchen, resta
 ## Recettes de burgers (Français)
 
 - [Recettes de burgers](https://burgerbreton.com/fr/recettes/): Nos recettes et techniques de burgers, du steak haché au pain, testées dans notre cuisine avec les quantités et les temps de cuisson exacts.
+- [Burger au quinoa maison : la galette qui tient](https://burgerbreton.com/fr/recettes/burger-au-quinoa-recette/): Une recette de burger végétarien au quinoa aux quantités pesées, cuite au four ou à la poêle, avec une version sans œuf et un tableau des protéines sourcé.
 - [Recette Culver's Deluxe maison : le ButterBurger](https://burgerbreton.com/fr/recettes/recette-culvers-deluxe-maison/): Le Culver's Deluxe fait maison : garnitures officielles, beurre sur le chapeau seul, steak frais pressé une fois. Testé trois fois, sans ketchup ni moutarde.
 - [Sauce Big Tasty maison : recette fumée du McDo](https://burgerbreton.com/fr/recettes/sauce-big-tasty-maison/): Sauce Big Tasty maison sans cuisson : 10 minutes au fouet, 1 heure au frais, des grammages testés et la fumée liquide dosée goutte à goutte.
 - [Smash burger : définition, histoire et recette](https://burgerbreton.com/fr/recettes/smash-burger-definition-histoire-recette/): Ce qu'est vraiment un smash burger, qui l'a inventé, pourquoi l'écraser donne plus de goût, la recette pas à pas et les cinq erreurs qui ruinent la croûte.
@@ -1686,6 +1688,7 @@ Content is original and first-hand: recipes are tested in our own kitchen, resta
 ## Recetas de hamburguesas (Español)
 
 - [Recetas de hamburguesas](https://burgerbreton.com/es/recetas/): Recetas y técnicas de hamburguesas, de la carne al pan, probadas en nuestra cocina con cantidades y tiempos exactos.
+- [Hamburguesa de quinoa: receta que no se desarma](https://burgerbreton.com/es/recetas/hamburguesa-de-quinoa-receta/): Hamburguesa de quinoa y alubias negras que no se desarma: cantidades en gramos, al horno o a la sartén, versión sin huevo y proteínas con fuente.
 - [Receta Culver's Deluxe casera: la ButterBurger](https://burgerbreton.com/es/recetas/receta-culvers-deluxe-casera/): Receta casera de la Culver's Deluxe: los ingredientes oficiales, la mantequilla solo en la tapa del pan y carne fresca a la plancha. Probada tres veces.
 - [Salsa Tasty casera: receta ahumada de McDonald's](https://burgerbreton.com/es/recetas/salsa-tasty-casera/): Receta de salsa Tasty con mayonesa, crema ácida y unas gotas de humo líquido: 10 minutos y 1 hora de heladera. Qué lleva la oficial y dónde comprarla.
 - [Smash burger: qué es, origen y cómo hacerla](https://burgerbreton.com/es/recetas/smash-burger-que-es-origen-receta/): Qué es una smash burger, quién la inventó de verdad, por qué la costra sabe a más, la receta paso a paso y los cinco errores que la secan.
